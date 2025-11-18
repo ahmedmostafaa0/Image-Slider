@@ -1,16 +1,64 @@
-# React + Vite
+# Image Slider
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A smooth image and text slider with animated transitions and a radial‑gradient background.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Full‑width image slider  
+- Overlaid text captions  
+- Animated transitions between slides  
+- Stylish radial‑gradient background  
+- Built using HTML, CSS, JavaScript
 
-## React Compiler
+## 📁 Project Structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```
+/public/images           # folder containing the slide images  
+/src                     # source files (JavaScript, CSS)  
+index.html               # main HTML file  
+package.json             # project dependencies & scripts  
+vite.config.js           # Vite configuration (if used)  
+.gitignore               # files to ignore  
+```
 
-## Expanding the ESLint configuration
+## 🛠️ Setup & Usage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository  
+   ```bash
+   git clone https://github.com/ahmedmostafaa0/Image-Slider.git
+   ```  
+2. Navigate into the project directory  
+   ```bash
+   cd Image-Slider
+   ```  
+3. Install dependencies  
+   ```bash
+   npm install
+   ```  
+4. Start the development server  
+   ```bash
+   npm run dev
+   ```  
+5. Open your browser and go to `http://localhost:3000` (or whichever port Vite assigns)  
+6. To build for production:  
+   ```bash
+   npm run build
+   ```
+
+## 🎨 Customization
+
+- Replace or add images inside the `public/images` folder  
+- Modify captions in the slide definition (JS or HTML)  
+- Adjust CSS (e.g., background gradient, transition speed) to fit your style  
+- If using Vite: update config in `vite.config.js` as needed
+
+## ✅ Why Use This
+
+- Lightweight & easy to integrate into your website  
+- Modern look with smooth animations  
+- Minimal dependencies — just vanilla JS/CSS (plus Vite if used)  
+- Great for hero sections, portfolios, landing pages  
+
+## 📄 License
+
+This project is open‑source. Feel free to use, modify, and distribute as you like.
